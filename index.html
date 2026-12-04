@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1557a6">
+  <meta name="description" content="Create a polished professional or European-style CV with Motijheel Area CV Builder.">
+  <title>MOTIJHEEL AREA – Professional CV Builder</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Motijheel Area CV Builder home">
+      <img src="logo.svg" alt="" width="44" height="44">
+      <span><strong>MOTIJHEEL AREA</strong><small>PROFESSIONAL CV BUILDER</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#builder" id="navCreate">Create CV</a>
+      <a href="#builder" data-format-link="professional">Professional CV</a>
+      <a href="#builder" data-format-link="europass">Europass CV</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="button button-outline header-cta" id="headerStart">Start building <span aria-hidden="true">→</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Build Your Professional CV <span>in Minutes</span></h1>
+        <p>Create a professional CV or European-style Europass CV with an easy step-by-step process. Your career story, beautifully presented.</p>
+        <div class="hero-actions">
+          <button class="button button-primary button-large" id="heroStart">Start Building Your CV <span aria-hidden="true">→</span></button>
+          <a class="text-link" href="#formats">Explore CV formats <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✓</span> No account required <span class="proof-separator">·</span> Your data stays in your browser</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a professionally designed CV">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✦</div>
+        <div class="resume-mockup">
+          <div class="mock-sidebar"><div class="mock-avatar">JD</div><i></i><i></i><i></i><div class="mock-line short"></div><div class="mock-line"></div><div class="mock-line medium"></div></div>
+          <div class="mock-main"><div class="mock-name"></div><div class="mock-title"></div><div class="mock-section-title"></div><div class="mock-line"></div><div class="mock-line"></div><div class="mock-line medium"></div><div class="mock-section-title second"></div><div class="mock-line"></div><div class="mock-line medium"></div><div class="mock-chart"><b></b><b></b><b></b><b></b><b></b></div></div>
+        </div>
+        <div class="floating-note"><span class="note-check">✓</span><span><b>Looking great!</b><small>Your CV is taking shape</small></span></div>
+        <div class="hero-tag"><span>✦</span> Designed for your success</div>
+      </div>
+      <div class="hero-bottom"><span>BUILT FOR AMBITION</span><span class="hero-bottom-line"></span><span>PROFESSIONAL · PERSONAL · YOURS</span></div>
+    </section>
+
+    <section class="formats-section section-wrap" id="formats">
+      <div class="section-heading">
+        <div class="eyebrow centered-eyebrow">A GREAT CV OPENS DOORS</div>
+        <h2>Choose the format that <span>fits your future</span></h2>
+        <p>Two thoughtful formats. One simple way to put your best self forward.</p>
+      </div>
+      <div class="format-cards">
+        <article class="format-card professional-card">
+          <div class="format-illustration pro-illustration"><div class="mini-cv"><div class="mini-sidebar"></div><div class="mini-content"><i></i><i></i><i></i><b></b><i></i><i></i></div></div><span class="illustration-badge">✦</span></div>
+          <div class="format-card-content"><div class="format-title-line"><h3>Professional CV</h3><span class="format-number">01</span></div>
+            <p>A polished, modern CV designed to make a memorable impression in the corporate world.</p>
+            <ul class="feature-list"><li><span>✓</span> Six distinctive professional templates</li><li><span>✓</span> Flexible colours and personal styling</li><li><span>✓</span> Ideal for corporate &amp; international roles</li></ul>
+            <button class="button button-primary format-select" data-format-choice="professional">Build a Professional CV <span>→</span></button>
+          </div>
+        </article>
+        <article class="format-card europass-card">
+          <div class="format-illustration euro-illustration"><div class="euro-stars">✦ ✦ ✦<br>✦　✦</div><div class="euro-paper"><b>EUROPASS</b><i></i><i></i><i></i><i></i></div><span class="euro-circle">EU</span></div>
+          <div class="format-card-content"><div class="format-title-line"><h3>Europass CV</h3><span class="format-number">02</span></div>
+            <p>A clear, structured European-style CV for opportunities across borders and disciplines.</p>
+            <ul class="feature-list"><li><span>✓</span> Recognisable European-style structure</li><li><span>✓</span> CEFR language proficiency levels</li><li><span>✓</span> Great for European work &amp; study</li></ul>
+            <button class="button button-navy format-select" data-format-choice="europass">Build a Europass CV <span>→</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="format-disclaimer">The Europass-inspired option is an independent CV format and is not an officially generated Europass document.</p>
+    </section>
+
+    <section class="builder-section" id="builder">
+      <div class="builder-top section-wrap">
+        <div><div class="eyebrow">YOUR CAREER, YOUR WAY</div><h2>Create a CV that <span>moves you forward</span></h2><p>Work through each step. Your CV preview updates as you go.</p></div>
+        <button class="button button-light" id="clearData">↺ <span>Clear all data</span></button>
+      </div>
+      <div class="builder-layout section-wrap">
+        <div class="builder-workspace">
+          <div class="progress-card">
+            <div class="progress-top"><span id="stepCounter">STEP 1 OF 5</span><span id="stepName">Format &amp; style</span></div>
+            <div class="progress-track"><div class="progress-value" id="progressValue"></div></div>
+            <div class="step-dots" id="stepDots" aria-label="Builder progress"></div>
+          </div>
+          <div class="form-card">
+            <div class="step-pane active" data-step-pane="0">
+              <div class="form-heading"><span class="step-icon">✦</span><div><h3>Start with your style</h3><p>Choose your CV format, template and signature colour.</p></div></div>
+              <div class="import-card">
+                <div class="import-card-copy"><span class="import-icon">↥</span><div><b>Have an existing CV?</b><small>Import a PDF, Word document or CV image to pre-fill your details.</small></div></div>
+                <div class="import-actions"><label class="button button-small button-outline" for="cvImportFile">Choose a file</label><input id="cvImportFile" type="file" accept=".pdf,.docx,.jpg,.jpeg,.png,image/jpeg,image/png" hidden><span class="import-types">PDF · DOCX · JPG · PNG</span></div>
+                <div class="import-status" id="importStatus" role="status" aria-live="polite"></div>
+                <p class="import-privacy">Your file is read in this browser only. Imported details are suggestions—review them before downloading.</p>
+              </div>
+              <div class="field-block"><label class="field-label">Choose your CV format <span class="required-mark">*</span></label>
+                <div class="format-options">
+                  <label class="format-option selected"><input type="radio" name="cvFormat" value="professional" checked><span class="radio-mark"></span><span><b>Professional CV</b><small>Modern, versatile layouts</small></span><span class="option-glyph">▤</span></label>
+                  <label class="format-option"><input type="radio" name="cvFormat" value="europass"><span class="radio-mark"></span><span><b>Europass CV</b><small>Structured European style</small></span><span class="option-glyph">◎</span></label>
+                </div>
+              </div>
+              <div class="field-block"><div class="label-row"><label class="field-label" for="templateSelect">Choose a template</label><span class="field-hint">Preview updates instantly</span></div><select id="templateSelect" class="control"><option value="modern-blue">Modern Blue</option><option value="corporate-navy">Corporate Navy</option><option value="elegant-grey">Elegant Grey</option><option value="minimal-white">Minimal White</option><option value="professional-sidebar">Professional Sidebar</option><option value="modern-executive">Modern Executive</option></select>
+                <div class="template-chips" id="templateChips"></div>
+              </div>
+              <div class="field-block"><div class="label-row"><span class="field-label">Choose your accent colour</span><span class="field-hint">Make it yours</span></div>
+                <div class="swatches">
+                  <button class="swatch active" type="button" data-color="#1557A6" aria-label="Royal Blue" title="Royal Blue"><i></i><span>Royal Blue</span></button>
+                  <button class="swatch" type="button" data-color="#102D59" aria-label="Navy Blue" title="Navy Blue"><i></i><span>Navy Blue</span></button>
+                  <button class="swatch" type="button" data-color="#38BDF8" aria-label="Sky Blue" title="Sky Blue"><i></i><span>Sky Blue</span></button>
+                  <button class="swatch" type="button" data-color="#16845B" aria-label="Green" title="Green"><i></i><span>Green</span></button>
+                  <button class="swatch" type="button" data-color="#7554B8" aria-label="Purple" title="Purple"><i></i><span>Purple</span></button>
+                  <button class="swatch" type="button" data-color="#252B36" aria-label="Black" title="Black"><i></i><span>Black</span></button>
+                  <button class="swatch" type="button" data-color="#8E3048" aria-label="Burgundy" title="Burgundy"><i></i><span>Burgundy</span></button>
+                  <button class="swatch" type="button" data-color="#687386" aria-label="Grey" title="Grey"><i></i><span>Grey</span></button>
+                  <label class="custom-swatch" title="Choose a custom colour"><input id="customColor" type="color" value="#1557a6"><span class="custom-plus">＋</span><small>Custom</small></label>
+                </div>
+              </div>
+              <div class="form-note"><span>✦</span> You can change your style at any time. Your information stays intact.</div>
+            </div>
+
+            <div class="step-pane" data-step-pane="1">
+              <div class="form-heading"><span class="step-icon">01</span><div><h3>Let’s get to know you</h3><p>Start with the details employers need to reach you.</p></div></div>
+              <div class="photo-upload-row"><div class="photo-preview" id="photoPreview"><span>👤</span></div><div class="photo-upload-copy"><b>Add a professional photo</b><small>JPG, PNG or WebP · Max 3 MB</small><div class="photo-actions"><label class="button button-small button-outline" for="photoUpload">Upload photo</label><input id="photoUpload" type="file" accept="image/png,image/jpeg,image/webp" hidden><button type="button" class="button button-small button-quiet" id="removePhoto">Remove</button></div></div></div>
+              <div class="fields-grid">
+                <div class="field"><label for="fullName">Full name <span class="required-mark">*</span></label><input class="control" id="fullName" data-field="fullName" autocomplete="name" placeholder="e.g. Alex Morgan" required><small class="error-message" data-error="fullName"></small></div>
+                <div class="field"><label for="jobTitle">Professional job title</label><input class="control" id="jobTitle" data-field="jobTitle" placeholder="e.g. Marketing Manager"></div>
+                <div class="field"><label for="email">Email address <span class="required-mark">*</span></label><input class="control" id="email" data-field="email" type="email" autocomplete="email" placeholder="you@example.com" required><small class="error-message" data-error="email"></small></div>
+                <div class="field"><label for="phone">Phone number</label><input class="control" id="phone" data-field="phone" type="tel" autocomplete="tel" placeholder="+880 1XXX XXXXXX"></div>
+                <div class="field"><label for="whatsapp">WhatsApp number</label><input class="control" id="whatsapp" data-field="whatsapp" type="tel" placeholder="+880 1XXX XXXXXX"></div>
+                <div class="field"><label for="nationality">Nationality</label><input class="control" id="nationality" data-field="nationality" placeholder="e.g. Bangladeshi"></div>
+                <div class="field full-width"><label for="address">Current address</label><input class="control" id="address" data-field="address" autocomplete="street-address" placeholder="Street address"></div>
+                <div class="field"><label for="city">City</label><input class="control" id="city" data-field="city" autocomplete="address-level2" placeholder="e.g. Dhaka"></div>
+                <div class="field"><label for="country">Country</label><input class="control" id="country" data-field="country" autocomplete="country-name" placeholder="e.g. Bangladesh"></div>
+                <div class="field"><label for="birthDate">Date of birth</label><input class="control" id="birthDate" data-field="birthDate" type="date"></div>
+                <div class="field"><label for="gender">Gender <span class="field-hint">Optional</span></label><select class="control" id="gender" data-field="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Self-describe</option></select></div>
+                <div class="field"><label for="linkedin">LinkedIn profile</label><input class="control" id="linkedin" data-field="linkedin" type="url" placeholder="https://linkedin.com/in/you"></div>
+                <div class="field"><label for="website">Personal website</label><input class="control" id="website" data-field="website" type="url" placeholder="https://yourwebsite.com"></div>
+                <div class="field"><label for="drivingLicence">Driving licence</label><input class="control" id="drivingLicence" data-field="drivingLicence" placeholder="e.g. Category B"></div>
+              </div>
+              <div class="europass-only ep-about-field"><div class="field"><label for="aboutMe">About me <span class="field-hint">Europass profile</span></label><textarea class="control" id="aboutMe" data-field="aboutMe" rows="4" placeholder="Describe your professional identity, strengths and goals."></textarea></div></div>
+            </div>
+
+            <div class="step-pane" data-step-pane="2">
+              <div class="form-heading"><span class="step-icon">02</span><div><h3>Your experience &amp; story</h3><p>Show the impact you’ve made and what you bring to a team.</p></div></div>
+              <div class="field-block"><label class="field-label" for="summary">Professional summary</label><textarea class="control textarea-large" id="summary" data-field="summary" rows="5" placeholder="A concise introduction highlighting your expertise, strengths and career direction..."></textarea><div class="writing-guide"><span>✦</span><div><b>A little writing guidance</b><p>Try 3–4 sentences: your experience, strongest skills, a notable achievement, and what you’re looking for. Keep it specific and in your own voice.</p></div></div></div>
+              <div class="section-divider"></div>
+              <div class="repeat-section-heading"><div><h4>Work experience</h4><p>Lead with achievements, not just responsibilities.</p></div><button type="button" class="button button-small button-outline add-button" data-add="experience">＋ Add experience</button></div>
+              <div id="experienceList" class="repeat-list"></div>
+              <div class="europass-only">
+                <div class="section-divider"></div>
+                <div class="field-block"><label for="communicationSkills">Communication skills</label><textarea class="control" id="communicationSkills" data-field="communicationSkills" rows="3" placeholder="Describe how you communicate and collaborate."></textarea></div>
+                <div class="field-block"><label for="organisationalSkills">Organisational skills</label><textarea class="control" id="organisationalSkills" data-field="organisationalSkills" rows="3" placeholder="Planning, coordination, leadership..."></textarea></div>
+                <div class="field-block"><label for="jobRelatedSkills">Job-related skills</label><textarea class="control" id="jobRelatedSkills" data-field="jobRelatedSkills" rows="3" placeholder="Role-specific skills and expertise."></textarea></div>
+              </div>
+            </div>
+
+            <div class="step-pane" data-step-pane="3">
+              <div class="form-heading"><span class="step-icon">03</span><div><h3>Education, skills &amp; more</h3><p>Round out your CV with your qualifications and strengths.</p></div></div>
+              <div class="repeat-section-heading"><div><h4>Education</h4><p>Include your most relevant qualifications.</p></div><button type="button" class="button button-small button-outline add-button" data-add="education">＋ Add education</button></div>
+              <div id="educationList" class="repeat-list"></div>
+              <div class="section-divider"></div>
+              <div class="repeat-section-heading"><div><h4>Skills</h4><p>Add skills that are relevant to the position you want.</p></div></div>
+              <div class="skill-groups" id="skillGroups"></div>
+              <div class="europass-only europass-languages">
+                <div class="section-divider"></div><h4 class="subsection-title">Language skills <span class="eu-badge">CEFR</span></h4>
+                <div class="fields-grid"><div class="field"><label for="motherTongue">Mother tongue(s)</label><input class="control" id="motherTongue" data-field="motherTongue" placeholder="e.g. Bengali"></div></div>
+                <div class="repeat-section-heading language-heading"><div><h4>Other languages</h4><p>Self-assess with the Common European Framework of Reference.</p></div><button type="button" class="button button-small button-outline add-button" data-add="language">＋ Add language</button></div>
+                <div id="languageList" class="repeat-list"></div>
+                <div class="section-divider"></div>
+                <div class="field-block"><label for="digitalSkills">Digital skills</label><textarea class="control" id="digitalSkills" data-field="digitalSkills" rows="3" placeholder="Software, tools, platforms and digital competencies."></textarea></div>
+              </div>
+              <div class="section-divider"></div>
+              <div class="repeat-section-heading"><div><h4>Additional sections</h4><p>Choose extra sections that strengthen your story.</p></div></div>
+              <div class="optional-picker" id="optionalPicker"></div>
+              <div id="optionalSections" class="optional-sections"></div>
+            </div>
+
+            <div class="step-pane" data-step-pane="4">
+              <div class="form-heading"><span class="step-icon">✓</span><div><h3>Your CV is ready to shine</h3><p>Check the preview, then export a PDF or editable Word document.</p></div></div>
+              <div class="final-summary" id="finalSummary"></div>
+              <div class="download-grid">
+                <button class="download-card pdf-download" id="downloadPdf"><span class="download-icon">PDF</span><span><b>Download PDF</b><small>Print-ready A4 document</small></span><span class="download-arrow">↓</span></button>
+                <button class="download-card word-download" id="downloadWord"><span class="download-icon">W</span><span><b>Download Word</b><small>Editable .docx document</small></span><span class="download-arrow">↓</span></button>
+              </div>
+              <p class="privacy-note" id="privacy"><span>🔒</span> Your CV is generated right here in your browser. We never upload or store your personal information.</p>
+              <div class="form-note"><span>✦</span> Need changes? Use Previous to revisit any step. Your preview updates automatically.</div>
+            </div>
+
+            <div class="form-footer">
+              <button type="button" class="button button-quiet" id="previousStep">← <span>Previous</span></button>
+              <div class="footer-actions"><button type="button" class="button button-outline save-button" id="saveProgress">▣ <span>Save progress</span></button><button type="button" class="button button-primary" id="nextStep"><span>Next step</span> <b>→</b></button></div>
+            </div>
+          </div>
+        </div>
+        <aside class="preview-column" id="previewColumn">
+          <div class="preview-toolbar"><div><span class="live-dot"></span><b>Live preview</b><span class="preview-page-label">A4 · Portrait</span></div><button type="button" class="preview-expand" id="closePreview" aria-label="Close preview">×</button></div>
+          <div class="preview-scroll"><article class="cv-document template-modern-blue" id="cvPreview" aria-label="Live CV preview"></article></div>
+          <div class="preview-footnote"><span>✦</span> Your preview reflects your selected template and colour.</div>
+        </aside>
+        <button class="mobile-preview-button" id="mobilePreviewButton"><span>▤</span> Preview CV <span class="mobile-preview-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="section-wrap">
+        <div class="about-heading">
+          <div class="eyebrow centered-eyebrow">ABOUT MOTIJHEEL AREA</div>
+          <h2 id="aboutTitle">One dedicated team. <span>One shared goal.</span></h2>
+          <p>Experienced people working together to grow stronger markets and better partnerships.</p>
+        </div>
+        <div class="about-grid">
+          <figure class="about-visual">
+            <img src="about-team.svg" alt="Motijheel Area sales and distribution colleagues connecting territories, partners and customers">
+            <figcaption><span>✦</span> Connected by purpose. Driven by people.</figcaption>
+          </figure>
+          <div class="about-content">
+            <h3>About Motijheel Area Team</h3>
+            <p>The Motijheel Area Team is a dedicated and performance-driven team responsible for managing Sales &amp; Distribution operations across its assigned territories.</p>
+            <p>The team consists of experienced and committed Territory Managers (TMs), each responsible for driving business growth, developing distribution networks, ensuring operational excellence, strengthening market presence, and maintaining strong relationships with business partners.</p>
+            <p>The team operates under the leadership of the Area Manager, who provides strategic direction, business guidance, performance monitoring, and operational support to all Territory Managers.</p>
+            <h4>Our key focus areas</h4>
+            <div class="focus-grid">
+              <article class="focus-card"><span>↗</span><div><h5>Business Growth</h5><p>Drive transaction growth, customer engagement and business performance.</p></div></article>
+              <article class="focus-card"><span>⇄</span><div><h5>Sales &amp; Distribution Excellence</h5><p>Expand market coverage and strengthen distribution channels.</p></div></article>
+              <article class="focus-card"><span>◎</span><div><h5>Team Leadership</h5><p>Foster effective territory management, accountability and development.</p></div></article>
+              <article class="focus-card"><span>✓</span><div><h5>Operational Excellence</h5><p>Maintain service quality, compliance and operational discipline.</p></div></article>
+              <article class="focus-card"><span>⌖</span><div><h5>Market Development</h5><p>Find new business opportunities and strengthen existing markets.</p></div></article>
+              <article class="focus-card"><span>▤</span><div><h5>Performance Management</h5><p>Monitor KPIs, achieve targets and support sustainable growth.</p></div></article>
+            </div>
+            <div class="about-commitment"><b>Our Commitment</b><p>Together, we strive to build a stronger distribution network, deliver outstanding business results, and establish Motijheel Area as a benchmark for Sales &amp; Distribution excellence.</p></div>
+          </div>
+        </div>
+        <blockquote class="about-tagline">“One Team, One Vision, One Goal <span>–</span> Driving Growth Through Sales &amp; Distribution Excellence.”</blockquote>
+      </div>
+    </section>
+    <section class="closing-cta" id="career-cta">
+      <div class="closing-inner"><div class="closing-star">✦</div><div><div class="eyebrow">YOUR FUTURE IS YOURS TO WRITE</div><h2>Make your next move <span>your best one.</span></h2><p>A confident CV is the first step towards a career you love.</p></div><button class="button button-white" id="closingStart">Create your CV <span>→</span></button></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main section-wrap"><a class="brand footer-brand" href="#home"><img src="logo.svg" alt="" width="42" height="42"><span><strong>MOTIJHEEL AREA</strong><small>PROFESSIONAL CV BUILDER</small></span></a><p class="footer-tagline">Create Your Professional Future</p><nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#builder" id="footerCreate">Create CV</a><a href="#builder" data-format-link="professional">Professional CV</a><a href="#builder" data-format-link="europass">Europass CV</a><a href="#about">About Us</a><a href="#privacy">Privacy Policy</a></nav></div>
+    <div class="footer-bottom section-wrap"><span>© <span id="currentYear"></span> Motijheel Area. All rights reserved.</span><span>Powered by <b>Motijheel Area</b></span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="mobile-preview-overlay" id="mobilePreviewOverlay" aria-hidden="true"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
+  <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
